@@ -1,107 +1,15 @@
 :root {
-  color-scheme: light;
-  background: #f1eee6;
-  color: #191c1a;
-  font-family: Arial, sans-serif;
-  --gutter: clamp(1.5rem, 5vw, 5rem);
-}
-
-* {
-  box-sizing: border-box;
+  background: #162524;
 }
 
 body {
   margin: 0;
 }
 
-.masthead {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 0.75rem 1rem;
-  min-height: 5.5rem;
-  padding: 1.25rem var(--gutter);
-  border-bottom: 1px solid #ccc7bb;
-}
-
-.masthead p {
-  margin: 0;
-}
-
-.wordmark {
-  font-weight: 800;
-  font-size: 1rem;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-}
-
-.discipline,
-.scene {
-  font: 0.875rem/1.5 "Courier New", monospace;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-}
-
-.discipline {
-  color: #4c524b;
-}
-
-main {
-  display: grid;
-  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
-  min-height: calc(100svh - 5.5rem);
-}
-
-.intro {
-  align-self: center;
-  padding: clamp(3.5rem, 9vw, 8rem) var(--gutter);
-}
-
-.scene {
-  margin: 0 0 1.5rem;
-  color: #744524;
-}
-
-h1 {
-  margin: 0;
-  font: normal clamp(3rem, 6.7vw, 8rem)/0.96 Georgia, serif;
-  letter-spacing: -0.065em;
-}
-
-h1 em {
-  color: #744524;
-}
-
-.description {
-  max-width: 28ch;
-  margin: 2rem 0 0;
-  font-size: clamp(1rem, 1.4vw, 1.25rem);
-  line-height: 1.55;
-  color: #4c524b;
-}
-
 .still {
-  min-height: 24rem;
-  background: #162524 url("assets/coastal-road.webp") center / cover no-repeat;
-}
-
-@media (max-width: 46rem) {
-  .masthead {
-    min-height: 4.5rem;
-  }
-
-  main {
-    grid-template-columns: 1fr;
-    grid-template-rows: auto 1fr;
-    min-height: calc(100svh - 4.5rem);
-  }
-
-  h1 {
-    font-size: clamp(3rem, 11vw, 5.5rem);
-  }
-
-  .still {
-    min-height: 18rem;
-  }
+  display: block;
+  width: 100%;
+  height: 100vh;
+  height: 100svh;
+  object-fit: cover;
 }
